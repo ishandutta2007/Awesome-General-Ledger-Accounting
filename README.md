@@ -28,6 +28,7 @@ Whether you are a **CFO**, **financial controller**, **chartered accountant**, *
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [⭐ Star History](#-star-history)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 - [⚠️ Disclaimer](#️-disclaimer)
 
 ---
@@ -148,6 +149,17 @@ The global accounting software and general ledger market is valued at approximat
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please open a Pull Request or Issue to add, update, or correct entries. Keep descriptions factual, include official links, and maintain the sorting order.
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome General Ledger Accounting**! If you find this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute updates
+- 📢 **Share** it with your finance, accounting, or FinTech engineering team
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
