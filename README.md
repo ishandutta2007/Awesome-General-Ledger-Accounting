@@ -58,84 +58,84 @@ The global accounting software and general ledger market is valued at approximat
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending):*
+*Sorted by GitHub_Stars (descending):*
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Modern, enterprise-ready open-source business intelligence and data exploration platform ideal for building real-time General Ledger dashboards, Trial Balance visualizations, and financial KPIs.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting double-entry General Ledger accounting, cryptographic hash-chained journal entries, analytic cost accounting, bank reconciliation, and live spreadsheet financial reports.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Fast, open-source BI and analytics tool enabling finance teams to query SQL-backed General Ledgers, build P&L/Balance Sheet reports, and schedule automated financial alerts.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with Tesseract OCR, SHA-256 checksums, and Archive Serial Numbers (ASN)—ideal for archiving supporting vouchers, invoices, and bank statements linked to General Ledger entries.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Flagship 100% open-source enterprise ERP featuring an immutable double-entry General Ledger, hierarchical Chart of Accounts, multi-currency accounting, dimensional Cost Centers/Projects, bank reconciliation, period-closing vouchers, and statutory tax/e-invoicing compliance (including India GST/TDS).
 
-- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first, privacy-focused open-source personal and small-business budgeting and ledger engine with multi-account reconciliation and envelope budgeting.
 
-- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted open-source double-entry personal/SMB financial manager featuring rule-based auto-categorization, multi-currency support, and cash-flow reporting.
 
-- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Mission-critical, strictly serializable open-source distributed financial accounting database written in Zig—engineered as a deterministic, ultra-high-throughput double-entry ledger for FinTechs and payment systems.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Modern open-source relational spreadsheet-database hybrid (Numeric/BlackLine close-workbench alternative) combining Excel-compatible and Python formulas, cell-level revision history, and live balance-sheet reconciliation schedules.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Modern, self-hosted open-source online accounting software built with Laravel and Vue.js (Xero / QuickBooks / Zoho Books alternative) offering double-entry bookkeeping, client portals, invoicing, expenses, and tax reports.
 
-- **[ImmuDB (`codenotary/immudb`)](https://github.com/codenotary/immudb)** [![GitHub stars](https://img.shields.io/github/stars/codenotary/immudb?style=social&color=white)](https://github.com/codenotary/immudb/stargazers)  
+- **[ImmuDB (`codenotary/immudb`)](https://github.com/codenotary/immudb)** [![GitHub_Stars](https://img.shields.io/github/stars/codenotary/immudb?style=social&color=white)](https://github.com/codenotary/immudb/stargazers)  
   Lightweight, high-speed immutable database with built-in cryptographic Merkle-tree verification—ideal for tamper-evident General Ledger audit trails and financial compliance logs.
 
-- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Clean, lightweight, easy-to-install open-source ERP/CRM suite built on PHP/MySQL/PostgreSQL featuring double-entry General Ledger accounting, Chart of Accounts bindings, invoicing, and bank reconciliation.
 
-- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Double-entry Plain Text Accounting system written in Python—enforcing strict balance assertions, multi-currency cost basis tracking, and rich web reporting via `Fava`.
 
-- **[Ledger (`ledger/ledger`)](https://github.com/ledger/ledger)** [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers)  
+- **[Ledger (`ledger/ledger`)](https://github.com/ledger/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers)  
   The original C++ command-line double-entry Plain Text Accounting system, inspiring `hledger` and `Beancount` with fast, Git-friendly plain-text journal reporting.
 
-- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payment platform featuring built-in invoicing, catalog management, and double-entry accounting/ledger integration.
 
-- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
   Reliable, cross-platform, Git-versioned open-source Plain Text Accounting engine written in Haskell—generating instant Trial Balance, Income Statement, and Balance Sheet reports.
 
-- **[GnuCash (`Gnucash/gnucash`)](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+- **[GnuCash (`Gnucash/gnucash`)](https://github.com/Gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
   Mature, cross-platform open-source desktop double-entry accounting software backed by SQLite/PostgreSQL/MySQL supporting customer/vendor ledgers, invoicing, scheduled transactions, and multi-currency accounts.
 
-- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Fast, modern open-source financial accounting platform built with TypeScript, Node.js, and React providing double-entry General Ledgers, multi-currency journals, inventory valuation, and real-time P&L / Balance Sheet statements.
 
-- **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+- **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
   Apache Foundation open-source core banking and financial ledger platform featuring built-in double-entry General Ledger accounting, maker-checker dual-control approvals, and loan/deposit sub-ledgers.
 
-- **[pgAudit (`pgaudit/pgaudit`)](https://github.com/pgaudit/pgaudit)** [![GitHub stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
+- **[pgAudit (`pgaudit/pgaudit`)](https://github.com/pgaudit/pgaudit)** [![GitHub_Stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
   Essential open-source PostgreSQL audit-logging extension ensuring General Ledger journal entries and database edit logs maintain detailed, compliance-ready audit trails.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Programmable, double-entry open-source financial ledger engine written in Go featuring the Numscript DSL, multi-currency wallets, escrow holds, and automated external statement reconciliation.
 
-- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub_Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
   Enterprise-grade open-source ERP platform engineered for multi-organization, parallel accounting schemas (US GAAP + IFRS dual ledgers), dimensional segment posting, and strict double-entry validation.
 
-- **[LedgerSMB (`ledgersmb/LedgerSMB`)](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+- **[LedgerSMB (`ledgersmb/LedgerSMB`)](https://github.com/ledgersmb/LedgerSMB)** [![GitHub_Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
   Mature, strictly auditable open-source double-entry accounting and ERP system backed by PostgreSQL enforcing Segregation of Duties (`SoD`), immutable posted transactions, multi-currency journals, and full database audit trails.
 
-- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub_Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
   Modular enterprise open-source business platform featuring strict double-entry accounting, analytic accounting, multi-company consolidation, and fiscal-year closing.
 
-- **[FrontAccounting (`FrontAccountingERP/FA`)](https://github.com/FrontAccountingERP/FA)** [![GitHub stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
+- **[FrontAccounting (`FrontAccountingERP/FA`)](https://github.com/FrontAccountingERP/FA)** [![GitHub_Stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
   Lightweight, battle-tested open-source web accounting and ERP system written in PHP/MySQL covering multi-currency General Ledger, journal entries, budgets, and fiscal-year closing.
 
-- **[Blnk (`jerry-enebeli/blnk`)](https://github.com/jerry-enebeli/blnk)** [![GitHub stars](https://img.shields.io/github/stars/jerry-enebeli/blnk?style=social&color=white)](https://github.com/jerry-enebeli/blnk/stargazers)  
+- **[Blnk (`jerry-enebeli/blnk`)](https://github.com/jerry-enebeli/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/jerry-enebeli/blnk?style=social&color=white)](https://github.com/jerry-enebeli/blnk/stargazers)  
   Open-source FinTech ledger engine designed for handling balances, transactions, and programmable double-entry money movement.
 
 ---
@@ -165,4 +165,4 @@ Thank you for exploring **Awesome General Ledger Accounting**! If you find this 
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, revenue/valuation figures, and GitHub star counts are compiled from public sources and may change over time. Always verify current terms directly with the respective vendor or repository.
+Pricing, free tier limits, revenue/valuation figures, and GitHub Stars_Counts are compiled from public sources and may change over time. Always verify current terms directly with the respective vendor or repository.
