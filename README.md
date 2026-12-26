@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero General Ledger](https://xero.com)**  
-
-  Cloud-native double-entry General Ledger featuring customizable Chart of Accounts, multi-currency revaluation, tracking categories, automated bank feeds, and real-time financial statements.
-
-
-
-- **[Intuit QuickBooks Online](https://intuit.com)**  
-
-  Ubiquitous cloud accounting and General Ledger platform offering automated bank rules, invoicing, Accounts Payable/Receivable, audit-log diffs, and 750+ native app integrations.
-
-
-
-- **[Oracle NetSuite](https://netsuite.com)**  
-
-  Enterprise cloud ERP and multi-subsidiary General Ledger automating intercompany eliminations, multi-book accounting (GAAP/IFRS), revenue recognition schedules, and dimensional reporting.
-
-
-
-- **[Sage Intacct](https://sage.com)**  
-
-  Cloud financial management platform celebrated for its multi-dimensional General Ledger, continuous global consolidation, automated SaaS billing journals, and open REST/XML APIs.
-
-
-
-- **[Rillet](https://rillet.com)**  
-
-  AI-native ERP and General Ledger designed for high-growth SaaS businesses automating multi-entity accounting, Stripe/Salesforce ASC 606 revenue schedules, and continuous close.
-
-
-
-- **[Puzzle.io](https://puzzle.io)**  
-
-  AI-powered autonomous General Ledger built for startups integrating natively with Stripe, Gusto, Rippling, Brex, and Ramp to generate real-time accrual journal entries and cash-burn metrics.
-
-
-
-- **[Numeric](https://numeric.io)**  
-
-  AI-driven financial close and accounting operations platform integrating directly with General Ledgers to automate sub-ledger reconciliations, close checklists, and Flux variance explanations.
-
-
-
-- **[FreshBooks](https://freshbooks.com)**  
-
-  Accessible cloud accounting and double-entry General Ledger platform built for service businesses and agencies uniting branded invoicing, time/expense tracking, and tax-ready reports.
-
-
-
-- **[Zoho Books](https://zoho.com)**  
-
-  Comprehensive cloud accounting suite offering multi-currency General Ledger accounting, client portals, automated bank feeds, inventory tracking, and statutory GST/VAT/Sales Tax compliance.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Industry-benchmark financial close and General Ledger reconciliation SaaS automating high-volume transaction matching, balance sheet substantiation, journal entry controls, and audit binders.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle NetSuite](https://netsuite.com)** | Enterprise cloud ERP and multi-subsidiary General Ledger automating intercompany eliminations, multi-book accounting (GAAP/IFRS), revenue recognition schedules, and dimensional reporting. | ~$999/mo base platform + ~$99–$130/user/mo | 14-day guided free trial / product tour upon request (no self-serve free tier) | ~$67.35B annual revenue (Oracle Corp.) |
+| **[Intuit QuickBooks Online](https://intuit.com)** | Ubiquitous cloud accounting and General Ledger platform offering automated bank rules, invoicing, Accounts Payable/Receivable, audit-log diffs, and 750+ native app integrations. | $20/mo (Solopreneur) or $38/mo (Simple Start, 1 user + 2 accountants) | Free tier ($0/mo, basic solopreneur features, no accountant access); 30-day free trial on paid tiers (card required) | ~$21.45B annual revenue (Intuit Inc.) |
+| **[Sage Intacct](https://sage.com)** | Cloud financial management platform celebrated for its multi-dimensional General Ledger, continuous global consolidation, automated SaaS billing journals, and open REST/XML APIs. | ~$10,920–$12,000/yr (single user, Core Financial Management) | No permanent free plan; temporary guided sandbox/trial available via sales/VARs upon request | ~$3.7B+ (£2.78B) annual revenue (The Sage Group) |
+| **[Xero General Ledger](https://xero.com)** | Cloud-native double-entry General Ledger featuring customizable Chart of Accounts, multi-currency revaluation, tracking categories, automated bank feeds, and real-time financial statements. | $25–$32/mo (Early/Starter plan; 20 invoices/quotes, 5 bills/mo) | 30-day free trial (full access, no credit card upfront; read-only after expiry) | ~$1.58B annual revenue (~$9B market cap) |
+| **[Zoho Books](https://zoho.com)** | Comprehensive cloud accounting suite offering multi-currency General Ledger accounting, client portals, automated bank feeds, inventory tracking, and statutory GST/VAT/Sales Tax compliance. | $15/mo billed annually (Standard plan) | Free forever plan ($0/mo): 1 user + 1 accountant, up to 1,000 invoices/yr (no bank feeds or multi-currency) | ~$1.5B (₹12,313 Cr) annual revenue (Zoho Corp.) |
+| **[BlackLine](https://blackline.com)** | Industry-benchmark financial close and General Ledger reconciliation SaaS automating high-volume transaction matching, balance sheet substantiation, journal entry controls, and audit binders. | ~$17,500/yr entry-level package (median mid-market $34K–$100K/yr) | No free tier or self-serve free trial (custom sales-led demo only) | ~$759M annual revenue (~$1.5B market cap) |
+| **[FreshBooks](https://freshbooks.com)** | Accessible cloud accounting and double-entry General Ledger platform built for service businesses and agencies uniting branded invoicing, time/expense tracking, and tax-ready reports. | $23/mo (Lite plan, up to 5 active clients, 1 user) | 30-day free trial (full access, no credit card required; no permanent free tier) | $1B+ valuation (~$75M–$80M+ est. ARR) |
+| **[Rillet](https://rillet.com)** | AI-native ERP and General Ledger designed for high-growth SaaS businesses automating multi-entity accounting, Stripe/Salesforce ASC 606 revenue schedules, and continuous close. | ~$20,000–$30,000+/yr (unlimited users, complexity-based) | No free tier or self-serve free trial (guided custom demo only) | $1B valuation (Unicorn, Series C) |
+| **[Numeric](https://numeric.io)** | AI-driven financial close and accounting operations platform integrating directly with General Ledgers to automate sub-ledger reconciliations, close checklists, and Flux variance explanations. | ~$30/user/mo historically; now custom quote-based modular pricing | No public free tier or self-serve free trial (sales-led demo & scoped onboarding) | $89M total funding (hundreds of millions valuation) |
+| **[Puzzle.io](https://puzzle.io)** | AI-powered autonomous General Ledger built for startups integrating natively with Stripe, Gusto, Rippling, Brex, and Ramp to generate real-time accrual journal entries and cash-burn metrics. | $30/mo or ~$25/mo billed annually (Starter, 1 seat, 25 lifetime AI credits) | 14-day free trial with full feature access (restricted to historical/read-only after trial) | Private early-stage startup (undisclosed revenue/valuation) |
 
 
 
